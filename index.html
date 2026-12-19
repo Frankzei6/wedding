@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="./media/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="./media/favicon.svg" />
+    <link rel="shortcut icon" href="./media/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./media/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="./media/site.webmanifest" />
+
+    <meta name="language" content="Chinese" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./media/og-image.webp" />
+
+    <meta
+      property="og:description"
+      content="一封会呼吸的婚礼邀请函，点开小屋看看我们的故事。"
+    />
+
+    <title>黄子敬 &amp; 杨梦莹 婚礼邀请函</title>
+
+    <script>
+      (function () {
+        function show(msg) {
+          var el = document.getElementById("boot-error");
+          if (!el || !msg) return;
+          el.hidden = false;
+          el.textContent = String(msg).slice(0, 240);
+        }
+        window.__bootShow = show;
+        window.addEventListener(
+          "error",
+          function (e) {
+            show((e.message || (e.target && e.target.src) || "未知错误") + "");
+          },
+          true,
+        );
+        window.addEventListener("unhandledrejection", function (e) {
+          var r = e.reason;
+          show(((r && (r.message || r)) || "未知错误") + "");
+        });
+        setTimeout(function () {
+          if (!window.__started) show("12 秒还没开始，卡在初始化");
+        }, 12000);
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/main-PsnFij4g.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/InvitationAccess-BIDhYDXu.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-4SxgC1TX.css">
+  </head>
+  <body>
+    <div class="preloader">
+      <div class="preloader__inner">
+        <div class="preloader__progress-wrapper">
+          <div class="preloader__progress-bar"></div>
+        </div>
+        <span class="preloader__percent">0%</span>
+
+        <div class="preloader__intro">
+          <p class="invite__kicker">WEDDING INVITATION</p>
+          <h1 class="invite__names">
+            <span data-invite="groom"></span>
+            <span class="invite__heart">&#9825;</span>
+            <span data-invite="bride"></span>
+          </h1>
+          <p class="invite__datetime" data-invite="datetime"></p>
+          <p class="invite__time" data-invite="time"></p>
+          <p class="invite__venue" data-invite="venue"></p>
+          <p class="invite__hint" data-invite="hint"></p>
+          <div class="preloader__buttons">
+            <button
+              id="enter-btn"
+              class="preloader__btn preloader__btn--primary"
+            >
+              进入小屋
+            </button>
+            <button
+              id="enter-silent-btn"
+              class="preloader__btn preloader__btn--secondary"
+            >
+              静音进入
+            </button>
+          </div>
+        </div>
+
+        <p id="boot-error" class="preloader__error" hidden></p>
+      </div>
+    </div>
+
+    <div id="experience-wrapper">
+      <canvas id="experience-canvas"></canvas>
+    </div>
+
+    <button id="back-btn" class="back-btn">&#8592; 返回</button>
+
+    <nav class="corner-credits" id="corner-credits" aria-label="致谢链接"></nav>
+
+  </body>
+</html>

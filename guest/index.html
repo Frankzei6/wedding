@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5ecd7" />
+    <title>给你的邀请</title>
+    <script type="module" crossorigin src="../assets/guest-DFEDj6-2.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/InvitationAccess-BIDhYDXu.js">
+    <link rel="stylesheet" crossorigin href="../assets/guest-BtYP8iRb.css">
+  </head>
+  <body class="login-active">
+    <main class="page-shell">
+      <section class="login-view" id="login-view">
+        <button class="login-cover-button" id="open-login" type="button" aria-haspopup="dialog">
+          <span class="paper-cover">
+            <span class="paper-cover__kicker">WEDDING INVITATION</span>
+            <span class="paper-cover__ornament" aria-hidden="true">
+              <svg viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                <path d="M2 20h32" />
+                <path d="M118 20h-32" />
+                <path d="M60 27c-6-5-11-8-11-13a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5-5 8-11 13z" />
+                <path d="M42 20c3-4 7-5 10-4" />
+                <path d="M78 20c-3-4-7-5-10-4" />
+              </svg>
+            </span>
+            <span class="paper-cover__names" id="cover-names"></span>
+            <span class="paper-cover__date" id="cover-date"></span>
+            <span class="paper-cover__venue" id="cover-venue"></span>
+            <span class="paper-cover__hint">点一下打开</span>
+          </span>
+        </button>
+
+        <dialog class="login-dialog" id="login-dialog">
+          <form id="login-form" method="dialog">
+            <h1>请输入你的名字和邀请码</h1>
+            <label for="guest-name">你的名字</label>
+            <input id="guest-name" name="guest-name" autocomplete="name" placeholder="写我们平时怎么叫你" required />
+            <label for="invite-code">邀请码</label>
+            <input id="invite-code" name="invite-code" type="text" autocapitalize="characters" spellcheck="false" placeholder="输入邀请码" required />
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button class="ink-button" type="submit">打开邀请函 <span aria-hidden="true">→</span></button>
+          </form>
+        </dialog>
+      </section>
+
+      <section class="guest-view" id="guest-view" hidden>
+        <article class="invitation">
+          <div class="couple-cover">
+            <p class="for-name" id="for-name"></p>
+            <p class="couple-cover__scope" id="guest-cover-scope"></p>
+            <p class="couple-cover__kicker">SAVE THE DATE</p>
+            <h1 class="couple-cover__names" id="guest-cover-names"></h1>
+            <p class="couple-cover__date" id="guest-cover-date"></p>
+            <p class="couple-cover__venue" id="guest-cover-venue"></p>
+          </div>
+
+          <figure class="couple-photo">
+            <img src="../photos/wedding-cover.jpg" alt="黄子敬与杨梦莹的结婚照" />
+          </figure>
+
+          <div class="details-paper">
+            <div class="details-content">
+              <section class="detail-section reminder-section" id="reminder-section">
+                <p class="section-label" id="reminder-label">01 · BEFORE YOU GO</p>
+                <h2 id="reminder-title">行前提醒</h2>
+                <p id="guest-remark" class="handwritten-copy"></p>
+              </section>
+
+              <section class="detail-section timeline-section" id="timeline-section">
+                <p class="section-label">YOUR LITTLE TIMELINE</p>
+                <h2>接下来的<mark>安排</mark></h2>
+                <div class="guest-timeline" id="guest-timeline"></div>
+              </section>
+
+              <section class="detail-section sign-section">
+                <p class="handwritten-copy" id="closing-copy"></p>
+              </section>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
