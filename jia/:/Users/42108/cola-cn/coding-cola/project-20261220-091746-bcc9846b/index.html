@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我们的家 · 点图纸看房间</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="stage" id="stage">
+      <div class="paper" id="paper">
+        <svg
+          id="plan"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-label="户型图纸"
+        >
+          <g id="rooms"></g>
+        </svg>
+      </div>
+
+      <div class="hint" id="hint">点一下房间，看看里面什么样子</div>
+
+      <aside class="room-card" id="card" hidden>
+        <div class="room-card__figure" id="cardFigure"></div>
+        <div class="room-card__body">
+          <p class="room-card__sub" id="cardSub"></p>
+          <h2 class="room-card__name" id="cardName"></h2>
+          <p class="room-card__note" id="cardNote"></p>
+          <a class="room-card__link" id="cardLink" target="_blank" rel="noopener"
+            >看效果图</a
+          >
+        </div>
+      </aside>
+
+      <button class="back" id="back" hidden>← 回到图纸</button>
+      <div class="label" id="label" hidden></div>
+    </div>
+
+    <script src="js/rooms.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
