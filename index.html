@@ -51,9 +51,6 @@
           var r = e.reason;
           show(((r && (r.message || r)) || "未知错误") + "");
         });
-        setTimeout(function () {
-          if (!window.__started) show("12 秒还没开始，卡在初始化");
-        }, 12000);
       })();
     </script>
     <script type="module" crossorigin src="./assets/main-2OgFh8oM.js"></script>
